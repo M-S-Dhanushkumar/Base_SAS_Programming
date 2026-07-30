@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_proc_sql_fulljoin",
+  "source_file": "PROC_SQL/PROC_SQL_Complex_Query.sas",
+  "source_blob_sha": "35aa87856db2651bdf159cad852f7a5400608d18",
+  "source_commit": "16cba0a379ec2e0805ef44605c0daed31fdab99f",
+  "notes": "PROC SQL FULL JOIN of two lab (LB-domain) tables on SUBJID/VISIT/LBCAT with a CASE-WHEN Identifier_Column (Matching/Not Matching Test), followed by a grouped mismatch count. Join logic byte-identical to upstream; input.lb and input.lab_metropolis substituted with small clinical mocks (the upstream local Windows path is not in the repo). The trailing PROC EXPORT steps that wrote to absolute Windows paths are omitted as they are not part of the join logic."
+}

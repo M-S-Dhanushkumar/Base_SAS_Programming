@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_if_then_do",
+  "source_file": "Exploring and validating data/If_then_do_Statement.sas",
+  "source_blob_sha": "eaee346cc073dc5c4b5987fa1a194ed0ad6bb68d",
+  "source_commit": "16cba0a379ec2e0805ef44605c0daed31fdab99f",
+  "notes": "IF-THEN-DO with multi-output DATA step on sashelp.cars, splitting Front/Rear drivetrain into front/rear tables; runs unmodified (self-contained, no external data)."
+}

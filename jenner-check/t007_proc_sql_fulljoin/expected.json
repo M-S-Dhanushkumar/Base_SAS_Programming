@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-30T12:29:35.806449+00:00",
+  "_captured_run_id": "r_92e4757fd0404b05b3271ccf00be5c01",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 5 rows from input.lb.",
+    "NOTE: Table unmatchingtest created.",
+    "NOTE: Table mismatch_count created."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_multi_if_freq",
+  "source_file": "Exploring and validating data/Multi_IF&Else_Statements.sas",
+  "source_blob_sha": "4284eabc664e027acfcdcd4d5ed0ddde9c3fa80d",
+  "source_commit": "16cba0a379ec2e0805ef44605c0daed31fdab99f",
+  "notes": "Multi-way IF/ELSE-IF mapping park Type codes to a ParkType label (with a fall-through that leaves unmatched types blank), then PROC FREQ. Script verbatim; pg1.np_summary substituted with a mock covering every branch."
+}

@@ -1,0 +1,7 @@
+                                                   The FREQ Procedure
+
+                                           Cumulative    Cumulative
+PressureGroup    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+0                       18     90.00           18        90.00
+1                        2     10.00           20       100.00

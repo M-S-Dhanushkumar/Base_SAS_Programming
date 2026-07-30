@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_custom_column_funcs",
+  "source_file": "Exploring and validating data/Custom_Column_Data_Step.sas",
+  "source_blob_sha": "c4468230183b4111a5140ae4f0918bf5f841c962",
+  "source_commit": "16cba0a379ec2e0805ef44605c0daed31fdab99f",
+  "notes": "Computed columns: StormLength from EndDate-StartDate+1 date arithmetic; WindAvg via MEAN() and WindRange via RANGE(of Wind1-Wind4). Script verbatim; input.storm_summary and input.storm_range substituted with small mocks in autoexec."
+}

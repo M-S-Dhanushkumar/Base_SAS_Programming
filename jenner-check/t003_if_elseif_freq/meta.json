@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_if_elseif_freq",
+  "source_file": "Exploring and validating data/If_else if_Statements.sas",
+  "source_blob_sha": "4dbe74ca8d69ef59743b7ee568ee2514c7c9de53",
+  "source_commit": "16cba0a379ec2e0805ef44605c0daed31fdab99f",
+  "notes": "IF/ELSE-IF classifying MinPressure into PressureGroup, then PROC FREQ. Script verbatim; pg1.storm_summary substituted with a small mock (Name/Basin/MinPressure/StartDate) built in autoexec since the EPG1V2 training library is not in the repo."
+}

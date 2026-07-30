@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-30T12:10:10.404676+00:00",
+  "_captured_run_id": "r_0d16c81def21485b9a89d146eb3a807f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 21 rows from pg1.storm_summary.",
+    "NOTE: Wrote storm_cat (21 rows, 5 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

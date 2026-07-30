@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-30T12:08:16.599169+00:00",
+  "_captured_run_id": "r_6b2089d1d0d34efd81c89605bb8c274a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 12 rows from sashelp.cars.",
+    "NOTE: Wrote front (9 rows, 15 columns).",
+    "NOTE: Wrote rear (1 rows, 15 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

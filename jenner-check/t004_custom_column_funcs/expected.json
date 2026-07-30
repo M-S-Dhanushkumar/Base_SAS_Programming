@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-30T12:10:47.276054+00:00",
+  "_captured_run_id": "r_9266b065aaad446cbe6f2046e930d20d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 5 rows from input.storm_summary.",
+    "NOTE: Wrote storm_length (5 rows, 5 columns).",
+    "NOTE: Wrote storm_wingavg (5 rows, 7 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

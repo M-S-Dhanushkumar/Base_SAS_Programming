@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_where_substr",
+  "source_file": "Exploring and validating data/WHERE_SUBSTR_Function.sas",
+  "source_blob_sha": "514198097dffa165234132609526135b87d00369",
+  "source_commit": "16cba0a379ec2e0805ef44605c0daed31fdab99f",
+  "notes": "WHERE clause using SUBSTR(Basin,2,1)=\"P\" to select Pacific-basin storms, with DROP of unused columns. Script verbatim; input.storm_summary substituted with a mock whose Basin codes exercise both the kept (EP/WP/SP) and dropped (NA) cases."
+}
