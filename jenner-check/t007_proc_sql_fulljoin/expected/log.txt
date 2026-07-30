@@ -1,0 +1,44 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library INPUT uses 1 concatenated paths.
+NOTE: DATA input.lb
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote input.lb (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA input.lab_metropolis
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote input.lab_metropolis (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset1
+
+
+NOTE: Read 5 rows from input.lb.
+NOTE: Wrote dataset1 (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset2
+
+
+NOTE: Read 5 rows from input.lab_metropolis.
+NOTE: Wrote dataset2 (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table unmatchingtest created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table mismatch_count created.
+NOTE: PROC SQL statement used.

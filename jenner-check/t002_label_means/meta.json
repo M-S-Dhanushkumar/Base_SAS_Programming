@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_label_means",
+  "source_file": "Analyse_And_Report_on_Data/Label_Function.sas",
+  "source_blob_sha": "21b9f402240a799d1b391c2b84104494d283c8d2",
+  "source_commit": "16cba0a379ec2e0805ef44605c0daed31fdab99f",
+  "notes": "LABEL statement with computed AvgMPG column on sashelp.cars, then PROC MEANS (labels show) and PROC PRINT LABEL NOOBS; runs unmodified (self-contained)."
+}

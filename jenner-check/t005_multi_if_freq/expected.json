@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-30T12:11:29.229562+00:00",
+  "_captured_run_id": "r_92046e0de86e4769ab5a18f5fc8991ef",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 10 rows from pg1.np_summary.",
+    "NOTE: Wrote park_type (10 rows, 4 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

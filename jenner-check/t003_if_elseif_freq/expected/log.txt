@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library PG1 uses 1 concatenated paths.
+NOTE: DATA pg1.storm_summary
+
+NOTE: Processing inline DATALINES (21 lines)
+
+NOTE: Read 21 rows from DATALINES.
+NOTE: Wrote pg1.storm_summary (21 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA storm_cat
+
+
+NOTE: Read 21 rows from pg1.storm_summary.
+NOTE: Wrote storm_cat (21 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_pressuregroup.spec.json
+NOTE: PROC FREQ statement used.

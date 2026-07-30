@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-07-30T12:12:16.014145+00:00",
+  "_captured_run_id": "r_7bbe6af1154f48568fac3516badb3925",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 5 rows from input.storm_summary.",
+    "NOTE: Wrote pacific (5 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
